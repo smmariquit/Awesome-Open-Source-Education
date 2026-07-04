@@ -6,16 +6,16 @@ An awesome curated list of free, open-source educational resources for students 
 
 ## What is Open Source Education?
 
-Open source education refers to freely available educational resources that anyone can access, use, modify, and share. These resources often include free courses, textbooks, lectures, and tools created under open licenses, removing barriers to knowledge and promoting lifelong learning. Whether you're a student seeking to learn new skills or an educator looking for high-quality teaching materials, open source education helps reduce costs and expand opportunities for learners worldwide.
+Open source education refers to freely available educational resources that anyone can access, use, modify, and share. These resources often include free courses, textbooks, lectures, and tools created under open licenses, removing barriers to knowledge and promoting lifelong learning. If you are a student seeking to learn new skills or an educator looking for high-quality teaching materials, open source education helps reduce costs and expand opportunities for learners worldwide.
 
 ---
 
 ## 📚 Resource Categories
 
 ### 🧮 [Math & Science](math-science.md)
-Comprehensive resources for mathematics, physics, chemistry, and other STEM subjects. Includes video solutions, practice problems, and interactive learning materials.
+full resources for mathematics, physics, chemistry, and other STEM subjects. Includes video solutions, practice problems, and interactive learning materials.
 
-**Featured Resource:** [PracticeProblems.org](https://www.practiceproblems.org/) - A comprehensive compilation of STEM practice problems with video solutions across multiple subjects including calculus, physics, chemistry, and advanced mathematics.
+**Featured Resource:** [PracticeProblems.org](https://www.practiceproblems.org/) - A full compilation of STEM practice problems with video solutions across multiple subjects including calculus, physics, chemistry, and advanced mathematics.
 
 ### 💻 [Computer Science](computer-science.md)
 Programming fundamentals, coding interview preparation, algorithms, and software engineering resources. Perfect for both beginners and advanced learners.
